@@ -1,0 +1,16 @@
+[package]
+name = "gruvbox-bar"
+version = "0.1.0"
+edition = "2021"
+description = "A minimal tmux-style Gruvbox Dark status bar plugin for Zellij"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/magnuspedro/zellij-gruvbox-bar"
+
+[dependencies]
+zellij-tile = "0.46.1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
